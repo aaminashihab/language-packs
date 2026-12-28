@@ -29,18 +29,18 @@ The pack also covers Python 3.10 to 3.13. Where an earlier Python version uses a
 
 Required:
 
-- [ ] These suggestions and comments are my own work. AI help with formatting is fine; the
+- [x] These suggestions and comments are my own work. AI help with formatting is fine; the
       linguistic judgment is mine.
-- [ ] I sign off under the Developer Certificate of Origin.
-- [ ] I license my suggestions and comments under Apache-2.0.
-- [ ] I agree to the Code of Conduct.
-- [ ] I have read "Your contributions and your data" (CONTRIBUTOR_PRIVACY.md, version 1.0) and agree.
+- [x] I sign off under the Developer Certificate of Origin.
+- [x] I license my suggestions and comments under Apache-2.0.
+- [x] I agree to the Code of Conduct.
+- [x] I have read "Your contributions and your data" (CONTRIBUTOR_PRIVACY.md, version 1.0) and agree.
 
 Optional:
 
 - [ ] My contribution data may appear in research datasets and publications (never my identity).
 
-Credit me as (keep one): anonymous · my GitHub handle · this name: `<name>`
+Credit me as (keep one): my GitHub handle
 
 Do not put an email address in this file. It is public. To reach us privately, write to
 <contribute@legesher.com>.
